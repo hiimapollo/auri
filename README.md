@@ -1,7 +1,36 @@
-# auri
-Music, Your way.
+# Auri
 
-The current version (0.8.3) Is in a closed beta, and we are preparing for the main release in version 1.0.0 though, this may change at any time.
-We are planning soon to open the Discord Server, this will give access to users to boost for beta access.
+**Music, Your Way.**
 
-We would love what you want for Auri, it helps a lot, and grows the community even more.
+Auri is a music application developed by **Orvyn Corporation**.
+
+## Current release
+
+**Version:** 0.8.4  
+**Release name:** Experience Overhaul  
+**Platform:** Linux x86_64 · KDE Plasma (Bazzite) · AppImage
+
+Auri is in beta development. Version 1.0.0 remains the planned full release; its scope and timing may change.
+
+## Highlights in 0.8.4
+
+- Immersive, full-screen Focus Mode with synchronized karaoke lyrics.
+- Live energy-ribbon waveform in Now Playing and Focus Mode.
+- Dock Studio popover for playback speed, equalizer, output device, and sleep timer.
+- Theme Studio accent preview cards and always-accessible background presets.
+- Renderer crash guard with recovery and reload actions.
+- Fix for the 0.8.3 startup regression.
+
+See [CHANGELOG.md](CHANGELOG.md) for release notes, verification details, and known limitations.
+
+## Platform
+
+The documented release target is Linux x86_64 on KDE Plasma, distributed as an AppImage. Other platforms are not currently claimed as supported.
+
+## Feedback
+
+Feedback and bug reports help guide Auri's development. Please include your Auri version, operating system, steps to reproduce, and relevant screenshots or logs when reporting a problem.
+
+## Ownership
+
+Auri is developed by **Orvyn Corporation**.

@@ -21,6 +21,14 @@ Auri is in beta development. Version 1.0.0 remains the planned full release; its
 - Renderer crash guard with recovery and reload actions.
 - Fix for the 0.8.3 startup regression.
 
+## Next release — 0.8.5 (In Development)
+
+Auri 0.8.5 is in development, with 48 tracked work items covering playback reliability, search and discovery, library and playlist tools, backups and storage, connected features, accessibility, settings, Linux integration, local hosting, and interface polish.
+
+The latest shipped version remains **0.8.4**. Version 0.8.5 is not yet released; features will be listed as shipped only after implementation and verification are complete.
+
+See [Linear](https://linear.app/orvyn-corporation/project/auri-a57f08eda454) for the active development scope.
+
 See [CHANGELOG.md](CHANGELOG.md) for release notes, verification details, and known limitations.
 
 ## Platform
